@@ -10,6 +10,7 @@ public class MonthlyReward {
         this.points = points;
     }
 
+    
     public String getMonth() {
         return month;
     }

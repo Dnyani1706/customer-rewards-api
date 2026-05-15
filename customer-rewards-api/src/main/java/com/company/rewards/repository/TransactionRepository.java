@@ -13,6 +13,7 @@ public class TransactionRepository {
 
     private final List<Transaction> transactions = new ArrayList<>();
 
+    
     @PostConstruct
     public void loadTransactions() {
 

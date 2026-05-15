@@ -10,6 +10,7 @@ public class Transaction {
     private double amount;
     private LocalDate transactionDate;
 
+    
     public Transaction(Long transactionId, Long customerId,
                        String customerName, double amount,
                        LocalDate transactionDate) {

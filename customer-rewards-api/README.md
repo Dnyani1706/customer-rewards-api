@@ -7,6 +7,7 @@ Spring Boot application to calculate reward points for customers.
 mvn clean install
 mvn spring-boot:run
 
+
 ## API
 
 GET /api/rewards

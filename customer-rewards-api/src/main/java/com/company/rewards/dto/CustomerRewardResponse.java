@@ -3,6 +3,7 @@ package com.company.rewards.dto;
 import java.util.List;
 
 public class CustomerRewardResponse {
+	
 
     private Long customerId;
     private String customerName;

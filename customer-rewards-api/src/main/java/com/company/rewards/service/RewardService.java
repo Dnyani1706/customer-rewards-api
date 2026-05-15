@@ -13,6 +13,7 @@ import java.util.stream.Collectors;
 @Service
 public class RewardService {
 
+	
     private final TransactionRepository repository;
 
     public RewardService(TransactionRepository repository) {
